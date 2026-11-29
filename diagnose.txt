@@ -1,29 +1,28 @@
-Lauf am 28.11.2026 17:06
+Lauf am 29.11.2026 01:29
 
 Vereinsspielplan (alle Mannschaften auf einmal):
-  ajax.club.matchplan                       59 gelesen,  57 neu,   0 vergangen
-  ajax.club.matchplan                       59 gelesen,   0 neu,   0 vergangen
+  ajax.club.matchplan                       57 gelesen,  56 neu,   0 vergangen
+  ajax.club.matchplan                       57 gelesen,   0 neu,   0 vergangen
   ajax.club.next.games                      10 gelesen,   0 neu,   0 vergangen
-  vereinsspielplan.druck                     2 gelesen,   0 neu,   0 vergangen
+  vereinsspielplan.druck                     1 gelesen,   0 neu,   0 vergangen
 
 Einzelabfragen zur Absicherung:
   Herren               10 gelesen,  0 neu
   Herren II             9 gelesen,  0 neu
   B-Junioren 9er        0 gelesen,  0 neu
   C-Junioren            6 gelesen,  0 neu
-  D-Junioren            5 gelesen,  0 neu
+  D-Junioren            1 gelesen,  0 neu
   D-Junioren II 7er     1 gelesen,  0 neu
   E-Junioren            0 gelesen,  0 neu
   F-Junioren            0 gelesen,  0 neu
 
-Insgesamt 57 kommende Spiele.
-Lade Spielstaetten fuer 57 Spiele (dauert einige Minuten) ...
-Spielstaette bekannt bei 53 von 57 Spielen.
-Datei kalender.ics geschrieben (57 Termine).
-Datei kalender-jugend.ics geschrieben (29 Termine).
+Insgesamt 56 kommende Spiele.
+Lade Spielstaetten fuer 56 Spiele (dauert einige Minuten) ...
+Spielstaette bekannt bei 52 von 56 Spielen.
+Datei kalender.ics geschrieben (56 Termine).
+Datei kalender-jugend.ics geschrieben (28 Termine).
 
 Gefundene Termine:
-27.11.2026 17:30  E-Junioren         TV 1875 Paderborn - CSC Paderborn
 28.11.2026 10:30  B-Junioren         CSC Paderborn 9er - JSG Altenautal-Lichtenau
 28.11.2026 13:00  C-Junioren         CSC Paderborn - JSG Holsen
 28.11.2026 15:24  D-Junioren         CSC Paderborn - FC Gütersloh II 2
