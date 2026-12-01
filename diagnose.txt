@@ -1,14 +1,14 @@
-Lauf am 30.11.2026 08:52
+Lauf am 01.12.2026 02:56
 
 Vereinsspielplan (alle Mannschaften auf einmal):
-  ajax.club.matchplan                       50 gelesen,  50 neu,   0 vergangen
-  ajax.club.matchplan                       50 gelesen,   0 neu,   0 vergangen
+  ajax.club.matchplan                       49 gelesen,  49 neu,   0 vergangen
+  ajax.club.matchplan                       49 gelesen,   0 neu,   0 vergangen
   ajax.club.next.games                      10 gelesen,   0 neu,   0 vergangen
   vereinsspielplan.druck                     0 gelesen,   0 neu,   0 vergangen
 
 Einzelabfragen zur Absicherung:
   Herren               10 gelesen,  0 neu
-  Herren II             9 gelesen,  0 neu
+  Herren II            10 gelesen,  0 neu
   B-Junioren 9er        0 gelesen,  0 neu
   C-Junioren            6 gelesen,  0 neu
   D-Junioren            1 gelesen,  0 neu
@@ -16,14 +16,13 @@ Einzelabfragen zur Absicherung:
   E-Junioren            0 gelesen,  0 neu
   F-Junioren            0 gelesen,  0 neu
 
-Insgesamt 50 kommende Spiele.
-Lade Spielstaetten fuer 50 Spiele (dauert einige Minuten) ...
-Spielstaette bekannt bei 50 von 50 Spielen.
-Datei kalender.ics geschrieben (50 Termine).
+Insgesamt 49 kommende Spiele.
+Lade Spielstaetten fuer 49 Spiele (dauert einige Minuten) ...
+Spielstaette bekannt bei 49 von 49 Spielen.
+Datei kalender.ics geschrieben (49 Termine).
 Datei kalender-jugend.ics geschrieben (22 Termine).
 
 Gefundene Termine:
-29.11.2026 14:30  Herren             FC Kastrioti Stukenbrock - CSC Paderborn
 01.12.2026 17:30  D-Junioren         CSC Paderborn - TSV Wewer
 05.12.2026 11:00  D-Junioren         JSG Alfen II 7er - CSC Paderborn II 7er
 06.12.2026 15:00  Herren             Suryoye Paderborn - CSC Paderborn
