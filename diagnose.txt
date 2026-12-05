@@ -1,4 +1,4 @@
-Lauf am 05.12.2026 08:15
+Lauf am 05.12.2026 17:24
 
 Vereinsspielplan (alle Mannschaften auf einmal):
   ajax.club.matchplan                       48 gelesen,  48 neu,   0 vergangen
@@ -12,7 +12,7 @@ Einzelabfragen zur Absicherung:
   B-Junioren 9er        0 gelesen,  0 neu
   C-Junioren            6 gelesen,  0 neu
   D-Junioren            0 gelesen,  0 neu
-  D-Junioren II 7er     1 gelesen,  0 neu
+  D-Junioren II 7er     0 gelesen,  0 neu
   E-Junioren            0 gelesen,  0 neu
   F-Junioren            0 gelesen,  0 neu
 
