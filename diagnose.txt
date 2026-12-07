@@ -1,8 +1,8 @@
-Lauf am 06.12.2026 22:52
+Lauf am 07.12.2026 08:47
 
 Vereinsspielplan (alle Mannschaften auf einmal):
-  ajax.club.matchplan                       57 gelesen,  56 neu,   1 vergangen
-  ajax.club.matchplan                       57 gelesen,   0 neu,   1 vergangen
+  ajax.club.matchplan                       56 gelesen,  56 neu,   0 vergangen
+  ajax.club.matchplan                       56 gelesen,   0 neu,   0 vergangen
   ajax.club.next.games                      10 gelesen,   0 neu,   0 vergangen
   vereinsspielplan.druck                     0 gelesen,   0 neu,   0 vergangen
 
