@@ -1,8 +1,8 @@
-Lauf am 08.12.2026 15:47
+Lauf am 09.12.2026 02:01
 
 Vereinsspielplan (alle Mannschaften auf einmal):
-  ajax.club.matchplan                       66 gelesen,  66 neu,   0 vergangen
-  ajax.club.matchplan                       66 gelesen,   0 neu,   0 vergangen
+  ajax.club.matchplan                       62 gelesen,  62 neu,   0 vergangen
+  ajax.club.matchplan                       62 gelesen,   0 neu,   0 vergangen
   ajax.club.next.games                      10 gelesen,   0 neu,   0 vergangen
   vereinsspielplan.druck                     0 gelesen,   0 neu,   0 vergangen
 
@@ -16,10 +16,10 @@ Einzelabfragen zur Absicherung:
   E-Junioren            0 gelesen,  0 neu
   F-Junioren            0 gelesen,  0 neu
 
-Insgesamt 66 kommende Spiele.
-Lade Spielstaetten fuer 66 Spiele (dauert einige Minuten) ...
-Spielstaette bekannt bei 59 von 66 Spielen.
-Datei kalender.ics geschrieben (66 Termine).
+Insgesamt 62 kommende Spiele.
+Lade Spielstaetten fuer 62 Spiele (dauert einige Minuten) ...
+Spielstaette bekannt bei 55 von 62 Spielen.
+Datei kalender.ics geschrieben (62 Termine).
 Datei kalender-jugend.ics geschrieben (35 Termine).
 
 Gefundene Termine:
@@ -58,10 +58,6 @@ Gefundene Termine:
 03.01.2027 15:30  D-Junioren         FC Altenhagen - CSC Paderborn
 03.01.2027 16:18  D-Junioren         TuS Brake - CSC Paderborn
 03.01.2027 17:42  D-Junioren         CSC Paderborn - Bünder SV 08/​09 II
-09.01.2027 11:30  Herren             CSC Paderborn - SG Hiddesen-Heidenoldendorf I
-09.01.2027 12:30  Herren             Blomberger SV - CSC Paderborn
-09.01.2027 13:30  Herren             TuS Eichholz-Remmighausen - CSC Paderborn
-09.01.2027 15:00  Herren             CSC Paderborn - BSV Müssen
 13.02.2027 13:00  Herren             CSC Paderborn - SC Ostenland
 19.02.2027 19:30  Herren             CSC Paderborn - Hövelhofer SV II
 21.02.2027 14:30  Herren             FC Kastrioti Stukenbrock - CSC Paderborn
