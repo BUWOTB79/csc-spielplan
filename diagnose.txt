@@ -1,8 +1,8 @@
-Lauf am 14.12.2026 03:55
+Lauf am 14.12.2026 21:25
 
 Vereinsspielplan (alle Mannschaften auf einmal):
-  ajax.club.matchplan                       58 gelesen,  58 neu,   0 vergangen
-  ajax.club.matchplan                       58 gelesen,   0 neu,   0 vergangen
+  ajax.club.matchplan                       58 gelesen,  49 neu,   9 vergangen
+  ajax.club.matchplan                       58 gelesen,   0 neu,   9 vergangen
   ajax.club.next.games                      10 gelesen,   0 neu,   0 vergangen
   vereinsspielplan.druck                     0 gelesen,   0 neu,   0 vergangen
 
@@ -16,22 +16,13 @@ Einzelabfragen zur Absicherung:
   E-Junioren            0 gelesen,  0 neu
   F-Junioren            0 gelesen,  0 neu
 
-Insgesamt 58 kommende Spiele.
-Lade Spielstaetten fuer 58 Spiele (dauert einige Minuten) ...
-Spielstaette bekannt bei 51 von 58 Spielen.
-Datei kalender.ics geschrieben (58 Termine).
-Datei kalender-jugend.ics geschrieben (31 Termine).
+Insgesamt 49 kommende Spiele.
+Lade Spielstaetten fuer 49 Spiele (dauert einige Minuten) ...
+Spielstaette bekannt bei 42 von 49 Spielen.
+Datei kalender.ics geschrieben (49 Termine).
+Datei kalender-jugend.ics geschrieben (22 Termine).
 
 Gefundene Termine:
-13.12.2026 10:30  D-Junioren         CSC Paderborn - JSG Hegensdorf
-13.12.2026 11:30  D-Junioren         CSC Paderborn - JSG Scharmede
-13.12.2026 12:45  D-Junioren         TuS Sennelager - CSC Paderborn
-13.12.2026 15:12  C-Junioren         JSG Hohenwepel/​M-O-H-N-D-D - CSC Paderborn
-13.12.2026 16:00  C-Junioren         CSC Paderborn - SC Bad Salzuflen
-13.12.2026 16:48  C-Junioren         SG FA Herringhausen/​Eickum - CSC Paderborn
-13.12.2026 17:36  C-Junioren         CSC Paderborn - JSG Schlangen-Oesterholz-Kohlstädt
-13.12.2026 18:24  C-Junioren         CSC Paderborn - RSV Barntrup
-13.12.2026 19:00  C-Juniorinnen      DSC Arminia Bielefeld U14w (9er) (CM) - CSC Paderborn
 29.12.2026 14:12  B-Junioren         SF BW Paderborn - CSC Paderborn
 29.12.2026 15:00  B-Junioren         CSC Paderborn - SF DJK Mastbruch
 29.12.2026 15:48  B-Junioren         SC Borchen - CSC Paderborn
