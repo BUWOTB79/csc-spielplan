@@ -1,8 +1,8 @@
-Lauf am 14.12.2026 21:25
+Lauf am 15.12.2026 19:45
 
 Vereinsspielplan (alle Mannschaften auf einmal):
-  ajax.club.matchplan                       58 gelesen,  49 neu,   9 vergangen
-  ajax.club.matchplan                       58 gelesen,   0 neu,   9 vergangen
+  ajax.club.matchplan                       52 gelesen,  52 neu,   0 vergangen
+  ajax.club.matchplan                       52 gelesen,   0 neu,   0 vergangen
   ajax.club.next.games                      10 gelesen,   0 neu,   0 vergangen
   vereinsspielplan.druck                     0 gelesen,   0 neu,   0 vergangen
 
@@ -16,13 +16,16 @@ Einzelabfragen zur Absicherung:
   E-Junioren            0 gelesen,  0 neu
   F-Junioren            0 gelesen,  0 neu
 
-Insgesamt 49 kommende Spiele.
-Lade Spielstaetten fuer 49 Spiele (dauert einige Minuten) ...
-Spielstaette bekannt bei 42 von 49 Spielen.
-Datei kalender.ics geschrieben (49 Termine).
+Insgesamt 52 kommende Spiele.
+Lade Spielstaetten fuer 52 Spiele (dauert einige Minuten) ...
+Spielstaette bekannt bei 45 von 52 Spielen.
+Datei kalender.ics geschrieben (52 Termine).
 Datei kalender-jugend.ics geschrieben (22 Termine).
 
 Gefundene Termine:
+27.12.2026 15:45  Herren             CSC Paderborn - SV 21 Büren
+27.12.2026 16:30  Herren             CSC Paderborn - SV Heide-Paderborn
+27.12.2026 19:15  Herren             SV Sande - CSC Paderborn
 29.12.2026 14:12  B-Junioren         SF BW Paderborn - CSC Paderborn
 29.12.2026 15:00  B-Junioren         CSC Paderborn - SF DJK Mastbruch
 29.12.2026 15:48  B-Junioren         SC Borchen - CSC Paderborn
