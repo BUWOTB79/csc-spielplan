@@ -1,4 +1,4 @@
-Lauf am 16.12.2026 21:19
+Lauf am 17.12.2026 06:24
 
 Vereinsspielplan (alle Mannschaften auf einmal):
   ajax.club.matchplan                       52 gelesen,  52 neu,   0 vergangen
@@ -18,7 +18,7 @@ Einzelabfragen zur Absicherung:
 
 Insgesamt 52 kommende Spiele.
 Lade Spielstaetten fuer 52 Spiele (dauert einige Minuten) ...
-Spielstaette bekannt bei 45 von 52 Spielen.
+Spielstaette bekannt bei 50 von 52 Spielen.
 Datei kalender.ics geschrieben (52 Termine).
 Datei kalender-jugend.ics geschrieben (22 Termine).
 
