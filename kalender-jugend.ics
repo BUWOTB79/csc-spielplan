@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:csc-032MK81PH0000000VS5489BTVSIO88SN@fussball-de
-DTSTAMP:20261217T062503Z
+DTSTAMP:20261217T151819Z
 DTSTART;TZID=Europe/Berlin:20261229T141200
 DTEND;TZID=Europe/Berlin:20261229T154200
 SUMMARY:B-Junioren: SF BW Paderborn - CSC Paderborn
@@ -54,19 +54,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:csc-032MK81PK4000000VS5489BTVSIO88SN@fussball-de
-DTSTAMP:20261217T062503Z
+DTSTAMP:20261217T151819Z
 DTSTART;TZID=Europe/Berlin:20261229T150000
 DTEND;TZID=Europe/Berlin:20261229T163000
 SUMMARY:B-Junioren: CSC Paderborn - SF DJK Mastbruch
-DESCRIPTION:Hallen-Kreisturnier HM\nSpielstaette: wart das Leben\nStand F
- USSBALL.DE: https://www.fussball.de/spiel/csc-paderborn-sf-djk-mastbruch
- /-/spiel/032MK81PK4000000VS5489BTVSIO88SN
+DESCRIPTION:Hallen-Kreisturnier HM\nSpielstaette: Halle\, Sportzentrum Dr
+ iftweg Delbrück\, Driftweg\, 33129 Delbrück\nStand FUSSBALL.DE: https:
+ //www.fussball.de/spiel/csc-paderborn-sf-djk-mastbruch/-/spiel/032MK81PK
+ 4000000VS5489BTVSIO88SN
 URL:https://www.fussball.de/spiel/csc-paderborn-sf-djk-mastbruch/-/spiel/
  032MK81PK4000000VS5489BTVSIO88SN
 CATEGORIES:B-Junioren
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-LOCATION:wart das Leben
+LOCATION:Halle\, Sportzentrum Driftweg Delbrück\, Driftweg\, 33129 Delbr
+ ück
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:B-Junioren: CSC Paderborn - SF DJK Mastbruch
@@ -80,7 +82,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:csc-032MK81PN8000000VS5489BTVSIO88SN@fussball-de
-DTSTAMP:20261217T062503Z
+DTSTAMP:20261217T151819Z
 DTSTART;TZID=Europe/Berlin:20261229T154800
 DTEND;TZID=Europe/Berlin:20261229T171800
 SUMMARY:B-Junioren: SC Borchen - CSC Paderborn
@@ -108,7 +110,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:csc-032MK81PQC000000VS5489BTVSIO88SN@fussball-de
-DTSTAMP:20261217T062503Z
+DTSTAMP:20261217T151819Z
 DTSTART;TZID=Europe/Berlin:20261229T163600
 DTEND;TZID=Europe/Berlin:20261229T180600
 SUMMARY:B-Junioren: CSC Paderborn - SV Marienloh
@@ -136,7 +138,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:csc-032MK81PTO000000VS5489BTVSIO88SN@fussball-de
-DTSTAMP:20261217T062503Z
+DTSTAMP:20261217T151819Z
 DTSTART;TZID=Europe/Berlin:20261229T172400
 DTEND;TZID=Europe/Berlin:20261229T185400
 SUMMARY:B-Junioren: CSC Paderborn - Delbrücker SC
@@ -164,7 +166,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:csc-032MK81Q08000000VS5489BTVSIO88SN@fussball-de
-DTSTAMP:20261217T062503Z
+DTSTAMP:20261217T151819Z
 DTSTART;TZID=Europe/Berlin:20261229T180000
 DTEND;TZID=Europe/Berlin:20261229T193000
 SUMMARY:B-Junioren: SV Heide-Paderborn - CSC Paderborn
@@ -192,19 +194,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:csc-032UCQQNBK000000VS5489BUVSA3K24A@fussball-de
-DTSTAMP:20261217T062503Z
+DTSTAMP:20261217T151819Z
 DTSTART;TZID=Europe/Berlin:20261230T101300
 DTEND;TZID=Europe/Berlin:20261230T114300
 SUMMARY:D-Junioren: VfL Oldentrup grün - CSC Paderborn II 7er
-DESCRIPTION:Vereinsturnier TU\nSpielstaette: wart das Leben\nStand FUSSBA
- LL.DE: https://www.fussball.de/spiel/vfl-oldentrup-gruen-csc-paderborn-i
- i-7er/-/spiel/032UCQQNBK000000VS5489BUVSA3K24A
+DESCRIPTION:Vereinsturnier TU\nSpielstaette: Halle\, Sporthalle Schulzent
+ rum Heepen\, Alter Postweg 33\, 33719 Bielefeld\nStand FUSSBALL.DE: http
+ s://www.fussball.de/spiel/vfl-oldentrup-gruen-csc-paderborn-ii-7er/-/spi
+ el/032UCQQNBK000000VS5489BUVSA3K24A
 URL:https://www.fussball.de/spiel/vfl-oldentrup-gruen-csc-paderborn-ii-7e
  r/-/spiel/032UCQQNBK000000VS5489BUVSA3K24A
 CATEGORIES:D-Junioren
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-LOCATION:wart das Leben
+LOCATION:Halle\, Sporthalle Schulzentrum Heepen\, Alter Postweg 33\, 3371
+ 9 Bielefeld
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:D-Junioren: VfL Oldentrup grün - CSC Paderborn II 7er
@@ -218,7 +222,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:csc-032UCQQNCK000000VS5489BUVSA3K24A@fussball-de
-DTSTAMP:20261217T062503Z
+DTSTAMP:20261217T151819Z
 DTSTART;TZID=Europe/Berlin:20261230T110500
 DTEND;TZID=Europe/Berlin:20261230T123500
 SUMMARY:D-Junioren: CSC Paderborn II 7er - TuS Hoberge-Uerentrup II
@@ -246,19 +250,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:csc-032UKMG6LO000000VS5489BUVSA3K24A@fussball-de
-DTSTAMP:20261217T062503Z
+DTSTAMP:20261217T151819Z
 DTSTART;TZID=Europe/Berlin:20261230T113600
 DTEND;TZID=Europe/Berlin:20261230T130600
 SUMMARY:D-Junioren: VfL Rheda II - CSC Paderborn II 7er
-DESCRIPTION:Vereinsturnier TU\nSpielstaette: wart das Leben\nStand FUSSBA
- LL.DE: https://www.fussball.de/spiel/vfl-rheda-ii-csc-paderborn-ii-7er/-
- /spiel/032UKMG6LO000000VS5489BUVSA3K24A
+DESCRIPTION:Vereinsturnier TU\nStand FUSSBALL.DE: https://www.fussball.de
+ /spiel/vfl-rheda-ii-csc-paderborn-ii-7er/-/spiel/032UKMG6LO000000VS5489B
+ UVSA3K24A
 URL:https://www.fussball.de/spiel/vfl-rheda-ii-csc-paderborn-ii-7er/-/spi
  el/032UKMG6LO000000VS5489BUVSA3K24A
 CATEGORIES:D-Junioren
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-LOCATION:wart das Leben
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:D-Junioren: VfL Rheda II - CSC Paderborn II 7er
@@ -272,19 +275,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:csc-032UCQQNDK000000VS5489BUVSA3K24A@fussball-de
-DTSTAMP:20261217T062503Z
+DTSTAMP:20261217T151819Z
 DTSTART;TZID=Europe/Berlin:20261230T115700
 DTEND;TZID=Europe/Berlin:20261230T132700
 SUMMARY:D-Junioren: CSC Paderborn II 7er - FC Gütersloh IV
-DESCRIPTION:Vereinsturnier TU\nSpielstaette: wart das Leben\nStand FUSSBA
- LL.DE: https://www.fussball.de/spiel/csc-paderborn-ii-7er-fc-guetersloh-
- iv/-/spiel/032UCQQNDK000000VS5489BUVSA3K24A
+DESCRIPTION:Vereinsturnier TU\nSpielstaette: Halle\, Sporthalle Schulzent
+ rum Heepen\, Alter Postweg 33\, 33719 Bielefeld\nStand FUSSBALL.DE: http
+ s://www.fussball.de/spiel/csc-paderborn-ii-7er-fc-guetersloh-iv/-/spiel/
+ 032UCQQNDK000000VS5489BUVSA3K24A
 URL:https://www.fussball.de/spiel/csc-paderborn-ii-7er-fc-guetersloh-iv/-
  /spiel/032UCQQNDK000000VS5489BUVSA3K24A
 CATEGORIES:D-Junioren
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-LOCATION:wart das Leben
+LOCATION:Halle\, Sporthalle Schulzentrum Heepen\, Alter Postweg 33\, 3371
+ 9 Bielefeld
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:D-Junioren: CSC Paderborn II 7er - FC Gütersloh IV
@@ -298,19 +303,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:csc-032UKMG6N0000000VS5489BUVSA3K24A@fussball-de
-DTSTAMP:20261217T062503Z
+DTSTAMP:20261217T151819Z
 DTSTART;TZID=Europe/Berlin:20261230T122400
 DTEND;TZID=Europe/Berlin:20261230T135400
 SUMMARY:D-Junioren: CSC Paderborn II 7er - VfB Schloß Holte III
-DESCRIPTION:Vereinsturnier TU\nSpielstaette: wart das Leben\nStand FUSSBA
- LL.DE: https://www.fussball.de/spiel/csc-paderborn-ii-7er-vfb-schloss-ho
- lte-iii/-/spiel/032UKMG6N0000000VS5489BUVSA3K24A
+DESCRIPTION:Vereinsturnier TU\nStand FUSSBALL.DE: https://www.fussball.de
+ /spiel/csc-paderborn-ii-7er-vfb-schloss-holte-iii/-/spiel/032UKMG6N00000
+ 00VS5489BUVSA3K24A
 URL:https://www.fussball.de/spiel/csc-paderborn-ii-7er-vfb-schloss-holte-
  iii/-/spiel/032UKMG6N0000000VS5489BUVSA3K24A
 CATEGORIES:D-Junioren
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-LOCATION:wart das Leben
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:D-Junioren: CSC Paderborn II 7er - VfB Schloß Holte III
@@ -324,19 +328,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:csc-032UKMG6O4000000VS5489BUVSA3K24A@fussball-de
-DTSTAMP:20261217T062503Z
+DTSTAMP:20261217T151819Z
 DTSTART;TZID=Europe/Berlin:20261230T131200
 DTEND;TZID=Europe/Berlin:20261230T144200
 SUMMARY:D-Junioren: CSC Paderborn II 7er - SC Wiedenbrück III
-DESCRIPTION:Vereinsturnier TU\nSpielstaette: wart das Leben\nStand FUSSBA
- LL.DE: https://www.fussball.de/spiel/csc-paderborn-ii-7er-sc-wiedenbruec
- k-iii/-/spiel/032UKMG6O4000000VS5489BUVSA3K24A
+DESCRIPTION:Vereinsturnier TU\nStand FUSSBALL.DE: https://www.fussball.de
+ /spiel/csc-paderborn-ii-7er-sc-wiedenbrueck-iii/-/spiel/032UKMG6O4000000
+ VS5489BUVSA3K24A
 URL:https://www.fussball.de/spiel/csc-paderborn-ii-7er-sc-wiedenbrueck-ii
  i/-/spiel/032UKMG6O4000000VS5489BUVSA3K24A
 CATEGORIES:D-Junioren
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-LOCATION:wart das Leben
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:D-Junioren: CSC Paderborn II 7er - SC Wiedenbrück III
@@ -350,7 +353,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:csc-032UDC7GJO000000VS5489BUVSA3K24A@fussball-de
-DTSTAMP:20261217T062503Z
+DTSTAMP:20261217T151819Z
 DTSTART;TZID=Europe/Berlin:20261230T135800
 DTEND;TZID=Europe/Berlin:20261230T152800
 SUMMARY:C-Junioren: CSC Paderborn - JSG Liemke/​Stukenbrock
@@ -378,19 +381,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:csc-032UDC7GLG000000VS5489BUVSA3K24A@fussball-de
-DTSTAMP:20261217T062503Z
+DTSTAMP:20261217T151819Z
 DTSTART;TZID=Europe/Berlin:20261230T144000
 DTEND;TZID=Europe/Berlin:20261230T161000
 SUMMARY:C-Junioren: SJC Hövelriege - CSC Paderborn
-DESCRIPTION:Vereinsturnier TU\nSpielstaette: wart das Leben\nStand FUSSBA
- LL.DE: https://www.fussball.de/spiel/sjc-hoevelriege-9er-csc-paderborn/-
- /spiel/032UDC7GLG000000VS5489BUVSA3K24A
+DESCRIPTION:Vereinsturnier TU\nSpielstaette: Halle\, Sporthalle Am Hallen
+ bad Hövelhof\, Am Hallenbad \, 33161 Hövelhof\nStand FUSSBALL.DE: http
+ s://www.fussball.de/spiel/sjc-hoevelriege-9er-csc-paderborn/-/spiel/032U
+ DC7GLG000000VS5489BUVSA3K24A
 URL:https://www.fussball.de/spiel/sjc-hoevelriege-9er-csc-paderborn/-/spi
  el/032UDC7GLG000000VS5489BUVSA3K24A
 CATEGORIES:C-Junioren
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-LOCATION:wart das Leben
+LOCATION:Halle\, Sporthalle Am Hallenbad Hövelhof\, Am Hallenbad \, 3316
+ 1 Hövelhof
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:C-Junioren: SJC Hövelriege - CSC Paderborn
@@ -404,7 +409,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:csc-032UDC7GMG000000VS5489BUVSA3K24A@fussball-de
-DTSTAMP:20261217T062503Z
+DTSTAMP:20261217T151819Z
 DTSTART;TZID=Europe/Berlin:20261230T150800
 DTEND;TZID=Europe/Berlin:20261230T163800
 SUMMARY:C-Junioren: CSC Paderborn - JSG Rietberg/​Mastholte II
@@ -432,19 +437,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:csc-032UDC7GNC000000VS5489BUVSA3K24A@fussball-de
-DTSTAMP:20261217T062503Z
+DTSTAMP:20261217T151819Z
 DTSTART;TZID=Europe/Berlin:20261230T153600
 DTEND;TZID=Europe/Berlin:20261230T170600
 SUMMARY:C-Junioren: CSC Paderborn - Hövelhofer SV
-DESCRIPTION:Vereinsturnier TU\nSpielstaette: wart das Leben\nStand FUSSBA
- LL.DE: https://www.fussball.de/spiel/csc-paderborn-hoevelhofer-sv-9er/-/
- spiel/032UDC7GNC000000VS5489BUVSA3K24A
+DESCRIPTION:Vereinsturnier TU\nSpielstaette: Halle\, Sporthalle Am Hallen
+ bad Hövelhof\, Am Hallenbad \, 33161 Hövelhof\nStand FUSSBALL.DE: http
+ s://www.fussball.de/spiel/csc-paderborn-hoevelhofer-sv-9er/-/spiel/032UD
+ C7GNC000000VS5489BUVSA3K24A
 URL:https://www.fussball.de/spiel/csc-paderborn-hoevelhofer-sv-9er/-/spie
  l/032UDC7GNC000000VS5489BUVSA3K24A
 CATEGORIES:C-Junioren
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-LOCATION:wart das Leben
+LOCATION:Halle\, Sporthalle Am Hallenbad Hövelhof\, Am Hallenbad \, 3316
+ 1 Hövelhof
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:C-Junioren: CSC Paderborn - Hövelhofer SV
@@ -458,7 +465,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:csc-032UDC7GPS000000VS5489BUVSA3K24A@fussball-de
-DTSTAMP:20261217T062503Z
+DTSTAMP:20261217T151819Z
 DTSTART;TZID=Europe/Berlin:20261230T163200
 DTEND;TZID=Europe/Berlin:20261230T180200
 SUMMARY:C-Junioren: VfB Schloß Holte III - CSC Paderborn
@@ -486,7 +493,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:csc-032TV7AHIO000000VS5489BUVSA3K24A@fussball-de
-DTSTAMP:20261217T062503Z
+DTSTAMP:20261217T151819Z
 DTSTART;TZID=Europe/Berlin:20270103T144200
 DTEND;TZID=Europe/Berlin:20270103T161200
 SUMMARY:D-Junioren: CSC Paderborn - VfL Rheda II
@@ -511,7 +518,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:csc-032TV7AHJS000000VS5489BUVSA3K24A@fussball-de
-DTSTAMP:20261217T062503Z
+DTSTAMP:20261217T151819Z
 DTSTART;TZID=Europe/Berlin:20270103T153000
 DTEND;TZID=Europe/Berlin:20270103T170000
 SUMMARY:D-Junioren: FC Altenhagen - CSC Paderborn
@@ -536,19 +543,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:csc-032TV7AHKS000000VS5489BUVSA3K24A@fussball-de
-DTSTAMP:20261217T062503Z
+DTSTAMP:20261217T151819Z
 DTSTART;TZID=Europe/Berlin:20270103T161800
 DTEND;TZID=Europe/Berlin:20270103T174800
 SUMMARY:D-Junioren: TuS Brake - CSC Paderborn
-DESCRIPTION:Vereinsturnier TU\nSpielstaette: wart das Leben\nStand FUSSBA
- LL.DE: https://www.fussball.de/spiel/tus-brake-csc-paderborn/-/spiel/032
- TV7AHKS000000VS5489BUVSA3K24A
+DESCRIPTION:Vereinsturnier TU\nStand FUSSBALL.DE: https://www.fussball.de
+ /spiel/tus-brake-csc-paderborn/-/spiel/032TV7AHKS000000VS5489BUVSA3K24A
 URL:https://www.fussball.de/spiel/tus-brake-csc-paderborn/-/spiel/032TV7A
  HKS000000VS5489BUVSA3K24A
 CATEGORIES:D-Junioren
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-LOCATION:wart das Leben
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:D-Junioren: TuS Brake - CSC Paderborn
@@ -562,19 +567,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:csc-032TV7AHMC000000VS5489BUVSA3K24A@fussball-de
-DTSTAMP:20261217T062503Z
+DTSTAMP:20261217T151819Z
 DTSTART;TZID=Europe/Berlin:20270103T174200
 DTEND;TZID=Europe/Berlin:20270103T191200
 SUMMARY:D-Junioren: CSC Paderborn - Bünder SV 08/​09 II
-DESCRIPTION:Vereinsturnier TU\nSpielstaette: wart das Leben\nStand FUSSBA
- LL.DE: https://www.fussball.de/spiel/csc-paderborn-buender-sv-08-09-ii/-
- /spiel/032TV7AHMC000000VS5489BUVSA3K24A
+DESCRIPTION:Vereinsturnier TU\nStand FUSSBALL.DE: https://www.fussball.de
+ /spiel/csc-paderborn-buender-sv-08-09-ii/-/spiel/032TV7AHMC000000VS5489B
+ UVSA3K24A
 URL:https://www.fussball.de/spiel/csc-paderborn-buender-sv-08-09-ii/-/spi
  el/032TV7AHMC000000VS5489BUVSA3K24A
 CATEGORIES:D-Junioren
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-LOCATION:wart das Leben
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:D-Junioren: CSC Paderborn - Bünder SV 08/​09 II
@@ -588,7 +592,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:csc-032VOI9230000000VS5489BTVV2QLM6T@fussball-de
-DTSTAMP:20261217T062503Z
+DTSTAMP:20261217T151819Z
 DTSTART;TZID=Europe/Berlin:20270213T103000
 DTEND;TZID=Europe/Berlin:20270213T120000
 SUMMARY:D-Junioren: JSG Schlangen-Oesterholz-Kohlstädt - CSC Paderborn
