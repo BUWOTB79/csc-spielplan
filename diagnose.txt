@@ -1,8 +1,8 @@
-Lauf am 21.12.2026 06:03
+Lauf am 21.12.2026 18:06
 
 Vereinsspielplan (alle Mannschaften auf einmal):
-  ajax.club.matchplan                       53 gelesen,  53 neu,   0 vergangen
-  ajax.club.matchplan                       53 gelesen,   0 neu,   0 vergangen
+  ajax.club.matchplan                       57 gelesen,  57 neu,   0 vergangen
+  ajax.club.matchplan                       57 gelesen,   0 neu,   0 vergangen
   ajax.club.next.games                      10 gelesen,   0 neu,   0 vergangen
   vereinsspielplan.druck                     0 gelesen,   0 neu,   0 vergangen
 
@@ -13,14 +13,14 @@ Einzelabfragen zur Absicherung:
   C-Junioren            5 gelesen,  0 neu
   D-Junioren            8 gelesen,  0 neu
   D-Junioren II 7er     3 gelesen,  0 neu
-  E-Junioren            0 gelesen,  0 neu
+  E-Junioren            4 gelesen,  0 neu
   F-Junioren            0 gelesen,  0 neu
 
-Insgesamt 53 kommende Spiele.
-Lade Spielstaetten fuer 53 Spiele (dauert einige Minuten) ...
-Spielstaette bekannt bei 46 von 53 Spielen.
-Datei kalender.ics geschrieben (53 Termine).
-Datei kalender-jugend.ics geschrieben (22 Termine).
+Insgesamt 57 kommende Spiele.
+Lade Spielstaetten fuer 57 Spiele (dauert einige Minuten) ...
+Spielstaette bekannt bei 50 von 57 Spielen.
+Datei kalender.ics geschrieben (57 Termine).
+Datei kalender-jugend.ics geschrieben (26 Termine).
 
 Gefundene Termine:
 27.12.2026 15:45  Herren             CSC Paderborn - SV 21 Büren
@@ -47,6 +47,10 @@ Gefundene Termine:
 03.01.2027 15:30  D-Junioren         FC Altenhagen - CSC Paderborn
 03.01.2027 16:18  D-Junioren         TuS Brake - CSC Paderborn
 03.01.2027 17:42  D-Junioren         CSC Paderborn - Bünder SV 08/​09 II
+23.01.2027 15:51  E-Junioren         FSV Bad Wünnenberg/​Leiberg II - CSC Paderborn
+23.01.2027 17:15  E-Junioren         CSC Paderborn - SC Grün-Weiß Paderborn II
+23.01.2027 18:15  E-Junioren         CSC Paderborn - SF BW Paderborn IV
+23.01.2027 19:03  E-Junioren         TV 1875 Paderborn II - CSC Paderborn
 13.02.2027 10:30  D-Junioren         JSG Schlangen-Oesterholz-Kohlstädt - CSC Paderborn
 13.02.2027 13:00  Herren             CSC Paderborn - SC Ostenland
 19.02.2027 19:30  Herren             CSC Paderborn - Hövelhofer SV II
