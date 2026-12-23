@@ -1,8 +1,8 @@
-Lauf am 23.12.2026 11:44
+Lauf am 23.12.2026 19:13
 
 Vereinsspielplan (alle Mannschaften auf einmal):
-  ajax.club.matchplan                       57 gelesen,  57 neu,   0 vergangen
-  ajax.club.matchplan                       57 gelesen,   0 neu,   0 vergangen
+  ajax.club.matchplan                       54 gelesen,  54 neu,   0 vergangen
+  ajax.club.matchplan                       54 gelesen,   0 neu,   0 vergangen
   ajax.club.next.games                      10 gelesen,   0 neu,   0 vergangen
   vereinsspielplan.druck                     0 gelesen,   0 neu,   0 vergangen
 
@@ -12,15 +12,15 @@ Einzelabfragen zur Absicherung:
   B-Junioren 9er        0 gelesen,  0 neu
   C-Junioren            5 gelesen,  0 neu
   D-Junioren            8 gelesen,  0 neu
-  D-Junioren II 7er     3 gelesen,  0 neu
+  D-Junioren II 7er     0 gelesen,  0 neu
   E-Junioren            4 gelesen,  0 neu
   F-Junioren            0 gelesen,  0 neu
 
-Insgesamt 57 kommende Spiele.
-Lade Spielstaetten fuer 57 Spiele (dauert einige Minuten) ...
-Spielstaette bekannt bei 52 von 57 Spielen.
-Datei kalender.ics geschrieben (57 Termine).
-Datei kalender-jugend.ics geschrieben (26 Termine).
+Insgesamt 54 kommende Spiele.
+Lade Spielstaetten fuer 54 Spiele (dauert einige Minuten) ...
+Spielstaette bekannt bei 50 von 54 Spielen.
+Datei kalender.ics geschrieben (54 Termine).
+Datei kalender-jugend.ics geschrieben (23 Termine).
 
 Gefundene Termine:
 27.12.2026 15:45  Herren             CSC Paderborn - SV 21 Büren
@@ -34,10 +34,7 @@ Gefundene Termine:
 29.12.2026 18:00  B-Junioren         SV Heide-Paderborn - CSC Paderborn
 30.12.2026 10:13  D-Junioren         VfL Oldentrup grün - CSC Paderborn
 30.12.2026 11:05  D-Junioren         CSC Paderborn - TuS Hoberge-Uerentrup II
-30.12.2026 11:36  D-Junioren         VfL Rheda II - SV Spexard Weiß
 30.12.2026 11:57  D-Junioren         CSC Paderborn - FC Gütersloh IV
-30.12.2026 12:24  D-Junioren         SV Spexard Weiß - VfB Schloß Holte III
-30.12.2026 13:12  D-Junioren         SV Spexard Weiß - SC Wiedenbrück III
 30.12.2026 13:58  C-Junioren         CSC Paderborn - JSG Liemke/​Stukenbrock
 30.12.2026 14:40  C-Junioren         SJC Hövelriege - CSC Paderborn
 30.12.2026 15:08  C-Junioren         CSC Paderborn - JSG Rietberg/​Mastholte II
