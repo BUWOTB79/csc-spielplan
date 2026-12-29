@@ -1,8 +1,8 @@
-Lauf am 28.12.2026 19:19
+Lauf am 29.12.2026 03:08
 
 Vereinsspielplan (alle Mannschaften auf einmal):
-  ajax.club.matchplan                       51 gelesen,  48 neu,   3 vergangen
-  ajax.club.matchplan                       51 gelesen,   0 neu,   3 vergangen
+  ajax.club.matchplan                       48 gelesen,  48 neu,   0 vergangen
+  ajax.club.matchplan                       48 gelesen,   0 neu,   0 vergangen
   ajax.club.next.games                      10 gelesen,   0 neu,   0 vergangen
   vereinsspielplan.druck                     0 gelesen,   0 neu,   0 vergangen
 
@@ -29,7 +29,7 @@ Gefundene Termine:
 29.12.2026 16:36  B-Junioren         CSC Paderborn - SV Marienloh
 29.12.2026 17:24  B-Junioren         CSC Paderborn - Delbrücker SC
 29.12.2026 18:00  B-Junioren         SV Heide-Paderborn - CSC Paderborn
-29.12.2026 18:30  Herren             Platz 1 aus Gruppe G (PH) - CSC Paderborn
+29.12.2026 18:30  Herren             Hövelhofer SV - CSC Paderborn
 30.12.2026 10:13  D-Junioren         VfL Oldentrup grün - CSC Paderborn
 30.12.2026 11:05  D-Junioren         CSC Paderborn - TuS Hoberge-Uerentrup II
 30.12.2026 11:57  D-Junioren         CSC Paderborn - FC Gütersloh IV
@@ -67,7 +67,7 @@ Gefundene Termine:
 09.05.2027 17:00  Herren             SC Grün-Weiß Paderborn - CSC Paderborn II
 17.05.2027 13:00  Herren             CSC Paderborn II - SF BW Paderborn II
 17.05.2027 15:30  Herren             CSC Paderborn - SF BW Paderborn
-23.05.2027 11:00  Herren             Africa United Football Club - CSC Paderborn II
+23.05.2027 13:00  Herren             Africa United Football Club - CSC Paderborn II
 23.05.2027 15:00  Herren             TSV Wewer - CSC Paderborn
 30.05.2027 13:00  Herren             CSC Paderborn II - Suryoye Paderborn II
 30.05.2027 15:00  Herren             CSC Paderborn - FC Kastrioti Stukenbrock
