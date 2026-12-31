@@ -1,8 +1,8 @@
-Lauf am 31.12.2026 07:04
+Lauf am 31.12.2026 16:39
 
 Vereinsspielplan (alle Mannschaften auf einmal):
-  ajax.club.matchplan                       52 gelesen,  52 neu,   0 vergangen
-  ajax.club.matchplan                       52 gelesen,   0 neu,   0 vergangen
+  ajax.club.matchplan                       53 gelesen,  43 neu,  10 vergangen
+  ajax.club.matchplan                       53 gelesen,   0 neu,  10 vergangen
   ajax.club.next.games                       9 gelesen,   0 neu,   0 vergangen
   vereinsspielplan.druck                     0 gelesen,   0 neu,   0 vergangen
 
@@ -16,23 +16,13 @@ Einzelabfragen zur Absicherung:
   E-Junioren            0 gelesen,  0 neu
   F-Junioren            0 gelesen,  0 neu
 
-Insgesamt 52 kommende Spiele.
-Lade Spielstaetten fuer 52 Spiele (dauert einige Minuten) ...
-Spielstaette bekannt bei 39 von 52 Spielen.
-Datei kalender.ics geschrieben (52 Termine).
-Datei kalender-jugend.ics geschrieben (24 Termine).
+Insgesamt 43 kommende Spiele.
+Lade Spielstaetten fuer 43 Spiele (dauert einige Minuten) ...
+Spielstaette bekannt bei 30 von 43 Spielen.
+Datei kalender.ics geschrieben (43 Termine).
+Datei kalender-jugend.ics geschrieben (14 Termine).
 
 Gefundene Termine:
-30.12.2026 10:13  D-Junioren         VfL Oldentrup grün - CSC Paderborn
-30.12.2026 11:05  D-Junioren         CSC Paderborn - TuS Hoberge-Uerentrup II
-30.12.2026 11:57  D-Junioren         CSC Paderborn - FC Gütersloh IV
-30.12.2026 12:48  D-Junioren         VfL Oldentrup II - CSC Paderborn
-30.12.2026 13:00  D-Junioren         FC Gütersloh IV - CSC Paderborn
-30.12.2026 13:58  C-Junioren         CSC Paderborn - JSG Liemke/​Stukenbrock
-30.12.2026 14:40  C-Junioren         SJC Hövelriege - CSC Paderborn
-30.12.2026 15:08  C-Junioren         CSC Paderborn - JSG Rietberg/​Mastholte II
-30.12.2026 15:36  C-Junioren         CSC Paderborn - Hövelhofer SV
-30.12.2026 16:32  C-Junioren         VfB Schloß Holte III - CSC Paderborn
 03.01.2027 14:42  D-Junioren         CSC Paderborn - VfL Rheda II
 03.01.2027 15:30  D-Junioren         FC Altenhagen - CSC Paderborn
 03.01.2027 16:18  D-Junioren         TuS Brake - CSC Paderborn
@@ -40,12 +30,13 @@ Gefundene Termine:
 09.01.2027 13:58  D-Junioren         CSC Paderborn - TuRa Elsen White
 09.01.2027 14:54  D-Junioren         CSC Paderborn - JSG Scharmede
 09.01.2027 16:04  D-Junioren         JSG Hegensdorf - CSC Paderborn
-11.01.2027 18:00  C-Junioren         JSG Nordkreis - CSC Paderborn
+11.01.2027 18:00  C-Junioren         JSG Bergheim-Nordkreis - CSC Paderborn
 11.01.2027 18:48  C-Junioren         JSG Schwaney-Egge 2 - CSC Paderborn
 11.01.2027 19:36  C-Junioren         CSC Paderborn - FC Dahl/​Dörenhagen
 12.01.2027 18:12  B-Junioren         CSC Paderborn 9er - SC Verl III
 12.01.2027 19:24  B-Junioren         Blomberger SV - CSC Paderborn 9er
 12.01.2027 20:12  B-Junioren         CSC Paderborn 9er - JSG Altenbeken-Egge
+06.02.2027 13:00  Herren             BV Bad Lippspringe II - CSC Paderborn
 13.02.2027 10:30  D-Junioren         JSG Schlangen-Oesterholz-Kohlstädt - CSC Paderborn
 13.02.2027 13:00  Herren             CSC Paderborn - SC Ostenland
 19.02.2027 19:30  Herren             CSC Paderborn - Hövelhofer SV II
